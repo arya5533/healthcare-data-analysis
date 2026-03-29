@@ -18,7 +18,7 @@ This project analyzes healthcare data using SQL and Power BI.
 
  📷 Dashboard Preview
 
-* Dashboard.png
+* ![Dashboard](dashboard.png)
 
  📁 Files Included
 
